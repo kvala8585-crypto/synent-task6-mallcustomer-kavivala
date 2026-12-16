@@ -94,6 +94,5 @@ K-Means is sensitive to feature scaling and the selected number of clusters. Thi
 ## 9. Repository Submission
 Suggested GitHub repository name:
 
-`synent-task6-customer-segmentation-yourname`
+`synent-task6-customer-segmentation-kavi vala`
 
-Before submitting, add your own name, review the generated charts and results, and follow your internship instructions for the GitHub link and short demo video.
